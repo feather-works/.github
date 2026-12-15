@@ -58,6 +58,7 @@ Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathe
 - [x] Complete the en-US and es-ES translations (interface and F1 help). [#8](https://github.com/feather-works/featherdocs/issues/8) (released in v0.1.11)
 - [x] Sort paragraphs A to Z, long sentences flagged in Review, reading and speaking time, and startup on graphics cards without usable Vulkan/OpenGL (released in v0.1.10).
 - [x] Go to page (Ctrl+G, Edit → Go to page, Review → Go to) and exported Markdown escapes a paragraph that starts like a heading, quote or list ("1. Introduction" comes back as a paragraph), on main for the next release.
+- [x] Pasting from Excel or LibreOffice keeps a cell with several lines as one cell, and rejecting an inserted paragraph mark (or accepting a deleted one, also for a deletion across paragraphs made here) joins the paragraphs, like Word (15/12/2026, on main for the next release).
 - [ ] Synonyms in English and Spanish. Character goal and AutoText (saved snippets with formatting, Insert → AutoText) done on 23/11/2026 for the next version.
 
 ## <img src="profile/imagens/featherslide.svg" width="24"> FeatherSlide 🟡
