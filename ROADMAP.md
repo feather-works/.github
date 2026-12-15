@@ -95,7 +95,7 @@ Still very raw.
 
 ## <img src="profile/imagens/featherpdf.svg" width="24"> FeatherPDF 🟡
 
-- [ ] Usability. [#1](https://github.com/feather-works/featherpdf/issues/1)
+- [ ] Usability (15/12/2026: in *Page by page* the mouse wheel scrolls inside a page taller than the screen and turns the page at its edge). [#1](https://github.com/feather-works/featherpdf/issues/1)
 - [ ] Use less RAM (find a better way to load and keep pages; reading from the mapped file released in v0.1.6; measured on 16/11 and closing a PDF now gives back the image cache, 232 → 28 MB, released in v0.1.9; what is left while open is in hayro-syntax and lopdf). [#2](https://github.com/feather-works/featherpdf/issues/2)
 - [ ] Other ways to make common tasks faster. [#3](https://github.com/feather-works/featherpdf/issues/3)
 - [x] Autosave recovery: unsaved documents get a backup copy every minute and come back after a crash as "name (recovered).pdf" (23/11/2026, for v0.1.10).
