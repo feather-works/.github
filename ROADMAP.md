@@ -54,7 +54,7 @@ Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathe
 - [ ] Better LaTeX editing. [#3](https://github.com/feather-works/featherdocs/issues/3)
 - [ ] Better document (`.docx`) support. [#4](https://github.com/feather-works/featherdocs/issues/4) (a file saved by LibreOffice now comes back the same: headings without stray numbers, header distance, note text style; still to check with a file saved by Word)
 - [x] Filling in forms. [#5](https://github.com/feather-works/featherdocs/issues/5)
-- [ ] Better MCP integration. [#6](https://github.com/feather-works/featherdocs/issues/6)
+- [ ] Better MCP integration. [#6](https://github.com/feather-works/featherdocs/issues/6) (15/12/2026: the MCP checks arguments before touching the document, so a wrong name or type, a block index outside the document or an empty call is an error saying what is accepted; the summary lists pending suggestions; on main for the next release)
 - [ ] Better charts and tables, and open them in FeatherSheet to edit. [#7](https://github.com/feather-works/featherdocs/issues/7)
 - [x] Complete the en-US and es-ES translations (interface and F1 help). [#8](https://github.com/feather-works/featherdocs/issues/8) (released in v0.1.11)
 - [x] Sort paragraphs A to Z, long sentences flagged in Review, reading and speaking time, and startup on graphics cards without usable Vulkan/OpenGL (released in v0.1.10).
