@@ -67,8 +67,8 @@ Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathe
 - [x] Fix layout drift: elements move slightly when an existing presentation
       is opened (embedded fonts, such as Barlow Condensed, are now measured and drawn with
       their own widths; released in v0.2.2). [#1](https://github.com/feather-works/featherslide/issues/1)
-- [ ] Usability across the editor. [#2](https://github.com/feather-works/featherslide/issues/2)
-- [ ] Usability of the MCP integration (wrong argument names, types, colors and alignments are now errors instead of a silent "ok"; images by file path; delete finds the element on any slide; 15/12/2026, on main for the next version). [#3](https://github.com/feather-works/featherslide/issues/3)
+- [ ] Usability across the editor (arrow-key nudges held down are one undo step; 15/12/2026, on main for the next version). [#2](https://github.com/feather-works/featherslide/issues/2)
+- [ ] Usability of the MCP integration (wrong argument names, types, colors and alignments are now errors instead of a silent "ok"; images by file path; delete finds the element on any slide; `slide_dados` fills tables and charts; 15/12/2026, on main for the next version). [#3](https://github.com/feather-works/featherslide/issues/3)
 - [ ] More templates. [#4](https://github.com/feather-works/featherslide/issues/4)
 - [ ] More animations (slide transitions now open from and save to `.pptx`, 23/11/2026, for the next version). [#5](https://github.com/feather-works/featherslide/issues/5)
 - [x] Go to a slide by number while presenting, footer "Start at", `.odp` inner margin, and the fix for `.fsdz` files that stopped opening after Replace or Outline (released in v0.2.1).
