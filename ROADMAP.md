@@ -23,7 +23,7 @@ The most complete app. Formulas are in good shape.
 - [ ] Look for other integrations. [#144](https://github.com/feather-works/feathersheet/issues/144)
 - [x] Sparklines in cells (v0.2.9).
 - [x] Gantt today line and bars colored by status (released in v0.3.0; feather-charts v0.3.5 by tag since v0.3.1). [#133](https://github.com/feather-works/feathersheet/issues/133)
-- [ ] Slicers and timelines for pivot tables. [#145](https://github.com/feather-works/feathersheet/issues/145)
+- [ ] Slicers and timelines for pivot tables; slicers on regular tables too (Table Design ▸ Insert Slicer, open and save in `.xlsx`). [#145](https://github.com/feather-works/feathersheet/issues/145)
 - [ ] Community add-ons. [#146](https://github.com/feather-works/feathersheet/issues/146)
 - [x] Password-protected `.xlsx` (open and save), Consolidate, 3D references (`Jan:Dec!B5`), grouped and calculated pivot items (released in v0.3.1).
 - [x] Audit of 13/11/2026 (released in v0.3.3): formulas closer to Excel (a formula pointing at an empty cell is 0, wildcards and the 0 criterion in COUNTIF/SUMIF, errors in SUMIFS, IFERROR over arrays, INDEX with row 0, text dates, TEXT sections) and no lost work (Ctrl+Z after opening another file, saving while a macro runs, empty recovery copy, Ctrl+C of a whole column, delete sheet asks first).
