@@ -17,7 +17,7 @@ The most complete app. Formulas are in good shape.
 
 - [ ] More languages (interface, function names and help beyond Portuguese
       and English; Spanish released, French interface released in v0.3.1). [#141](https://github.com/feather-works/feathersheet/issues/141)
-- [ ] Faster formula recalculation. [#142](https://github.com/feather-works/feathersheet/issues/142)
+- [ ] Faster formula recalculation (exact VLOOKUP/HLOOKUP/MATCH answered by an index: a full recalc of 61k lookup formulas uses 3.7× less CPU, for v0.5.4). [#142](https://github.com/feather-works/feathersheet/issues/142)
 - [ ] Better FeatherQuery (Power Query M ↔ FeatherQuery script and the queries saved inside .xlsx released in v0.3.0; renaming, folders, named steps, Excel .iqy Web queries, SQLite, PostgreSQL, MySQL and SQL Server databases and macro autocomplete released in v0.3.3). [#94](https://github.com/feather-works/feathersheet/issues/94), [#93](https://github.com/feather-works/feathersheet/issues/93), [#70](https://github.com/feather-works/feathersheet/issues/70)
 - [ ] Test many more macros (real VBA files converted to JavaScript). [#143](https://github.com/feather-works/feathersheet/issues/143)
 - [ ] Look for other integrations. [#144](https://github.com/feather-works/feathersheet/issues/144)
@@ -45,7 +45,7 @@ The most complete app. Formulas are in good shape.
 - [x] Iterative calculation, Excel-like thousands separator on typing/paste/CSV, engine messages and error codes in the app language, and startup on graphics cards without usable Vulkan/OpenGL (released in v0.3.2). [#163](https://github.com/feather-works/feathersheet/issues/163)
 - [x] A name that does not exist in place of a range (COUNTIF, SUMIF, VLOOKUP, XLOOKUP…) gives #NAME? like Excel, not #VALUE!; defined names as ranges in COUNTIF and MATCH checked with a test (15/12/2026, for v0.5.4).
 - [x] `.xlsx` fidelity: a different border line on each side (thin left, thick bottom) comes back the same; zero-height rows and medium/thick borders checked by a round-trip test. An `.xlsx` with a broken sheet opens the other sheets, leaves that one empty, says which, and Ctrl+S asks for another name (15/12/2026, for v0.5.4).
-- [x] Damaged files: a cut or broken `.fshz` keeps the sheets before the break, an `.xlsx` cut at the end opens the parts that came in whole, and both say what was lost; `.xlsx` default row height, hidden row/column headers and zoom per sheet round-trip (15/12/2026, for v0.5.4).
+- [x] Damaged files: a cut or broken `.fshz` keeps the sheets before the break, also with a password; an `.xlsx` cut at the end opens the parts that came in whole, and both say what was lost; `.xlsx` default row height, hidden row/column headers and zoom per sheet round-trip (15/12/2026, for v0.5.4).
 
 Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathersheet/blob/main/ROADMAP.md).
 
