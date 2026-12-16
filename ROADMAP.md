@@ -45,6 +45,7 @@ The most complete app. Formulas are in good shape.
 - [x] Iterative calculation, Excel-like thousands separator on typing/paste/CSV, engine messages and error codes in the app language, and startup on graphics cards without usable Vulkan/OpenGL (released in v0.3.2). [#163](https://github.com/feather-works/feathersheet/issues/163)
 - [x] A name that does not exist in place of a range (COUNTIF, SUMIF, VLOOKUP, XLOOKUP…) gives #NAME? like Excel, not #VALUE!; defined names as ranges in COUNTIF and MATCH checked with a test (15/12/2026, for v0.5.4).
 - [x] `.xlsx` fidelity: a different border line on each side (thin left, thick bottom) comes back the same; zero-height rows and medium/thick borders checked by a round-trip test. An `.xlsx` with a broken sheet opens the other sheets, leaves that one empty, says which, and Ctrl+S asks for another name (15/12/2026, for v0.5.4).
+- [x] Damaged files: a cut or broken `.fshz` keeps the sheets before the break, an `.xlsx` cut at the end opens the parts that came in whole, and both say what was lost; `.xlsx` default row height, hidden row/column headers and zoom per sheet round-trip (15/12/2026, for v0.5.4).
 
 Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathersheet/blob/main/ROADMAP.md).
 
