@@ -17,7 +17,7 @@ The most complete app. Formulas are in good shape.
 
 - [ ] More languages (interface, function names and help beyond Portuguese
       and English; Spanish released, French interface released in v0.3.1). [#141](https://github.com/feather-works/feathersheet/issues/141)
-- [ ] Faster formula recalculation (exact VLOOKUP/HLOOKUP/MATCH answered by an index, 3.7× less CPU on 61k lookups; approximate ones by binary search, 2000 of them on 200k rows 533 → 7 ms; for v0.5.4). [#142](https://github.com/feather-works/feathersheet/issues/142)
+- [ ] Faster formula recalculation (exact VLOOKUP/HLOOKUP/MATCH answered by an index, 3.7× less CPU on 61k lookups; approximate VLOOKUP/XLOOKUP/MATCH/XMATCH by binary search, 2000 of them on 200k rows from 0.5–85 s down to 7–26 ms; for v0.5.4). [#142](https://github.com/feather-works/feathersheet/issues/142)
 - [ ] Better FeatherQuery (Power Query M ↔ FeatherQuery script and the queries saved inside .xlsx released in v0.3.0; renaming, folders, named steps, Excel .iqy Web queries, SQLite, PostgreSQL, MySQL and SQL Server databases and macro autocomplete released in v0.3.3). [#94](https://github.com/feather-works/feathersheet/issues/94), [#93](https://github.com/feather-works/feathersheet/issues/93), [#70](https://github.com/feather-works/feathersheet/issues/70)
 - [ ] Test many more macros (real VBA files converted to JavaScript). [#143](https://github.com/feather-works/feathersheet/issues/143)
 - [ ] Look for other integrations. [#144](https://github.com/feather-works/feathersheet/issues/144)
