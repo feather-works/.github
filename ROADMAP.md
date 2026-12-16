@@ -53,7 +53,7 @@ Detailed plan: [feathersheet/ROADMAP.md](https://github.com/feather-works/feathe
 
 - [ ] Usability across the editor. [#1](https://github.com/feather-works/featherdocs/issues/1)
 - [ ] A better menu. [#2](https://github.com/feather-works/featherdocs/issues/2)
-- [ ] Better LaTeX editing. [#3](https://github.com/feather-works/featherdocs/issues/3) (15/12/2026: a `\label` right after `\begin`, as in a theorem or figure, is no longer lost, so `\ref` links to it; on main for the next release)
+- [ ] Better LaTeX editing. [#3](https://github.com/feather-works/featherdocs/issues/3) (15/12/2026: a `\label` right after `\begin`, as in a theorem or figure, is no longer lost, so `\ref` links to it; `\ref` to a captioned `lstlisting` shows its number and `\citeauthoronline`, `\citealp`, `\citealt` and `\citeyearpar` no longer print the key; `docs/PARIDADE-LATEX-ABRANGENCIA.md` re-checked item by item: 206 work, 3 still wrong; on main for the next release)
 - [ ] Better document (`.docx`) support. [#4](https://github.com/feather-works/featherdocs/issues/4) (a file saved by LibreOffice now comes back the same: headings without stray numbers, header distance, note text style; still to check with a file saved by Word; 15/12/2026: an empty Word paragraph that holds a floating picture no longer disappears)
 - [x] Filling in forms. [#5](https://github.com/feather-works/featherdocs/issues/5)
 - [ ] Better MCP integration. [#6](https://github.com/feather-works/featherdocs/issues/6) (15/12/2026: the MCP checks arguments before touching the document, so a wrong name or type, a block index outside the document or an empty call is an error saying what is accepted; the summary lists pending suggestions; on main for the next release)
