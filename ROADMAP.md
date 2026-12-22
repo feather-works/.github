@@ -8,7 +8,7 @@ Status: ✅ in good shape · 🟡 usable, needs work · 🔴 early stage
 
 ## Every app
 
-- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.21) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet, FeatherNotes, FeatherWorks Launcher, FeatherCAD.
+- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.21) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet, FeatherNotes, FeatherWorks Launcher, FeatherCAD, FeatherCode, FeatherDocs, FeatherSlide. Ready, waiting for the 1.0 push: FeatherDB.
 - [ ] **Ribbon icons**: redraw the ones that still look rough, so every tab
       has a clear and consistent set (in `feather-ui`, shared by all apps). [#1](https://github.com/feather-works/feather-ui/issues/1)
 
