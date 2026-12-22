@@ -151,7 +151,8 @@ Left the FeatherOffice repository on 2026-11-16 and now lives in
 - [ ] Phase 3: paper space (layouts and viewports).
 - [x] Native window with `pelicano`/`feather-ui`, like the other apps (14/12/2026; the Tauri app was deleted).
 - [x] Next version: drawings come back after a crash, PDF on the paper of the sheet itself, AutoCAD aliases in Portuguese too, Enter repeats the last command, undo inside a command removes only the last point.
-- [ ] Warn before saving a DXF that loses something (in progress).
+- [x] Next version: asks before saving a DXF that loses something and lists what is lost; no hatch disappears; the PDF page covers whole blocks and warns about images.
+- [ ] Write DXF R2000+ (today R12) so hatches, line weights and exact colors survive.
 - [x] First release: 0.1.0 alpha on 2026-11-16 (`.deb` and Windows installer; `.tar.gz` for the Launcher added on 2026-11-19).
 - [ ] Run the Windows installer on a real Windows machine (it was cross-built on Linux).
 
