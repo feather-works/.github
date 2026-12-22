@@ -8,7 +8,7 @@ Status: ✅ in good shape · 🟡 usable, needs work · 🔴 early stage
 
 ## Every app
 
-- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.19) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet.
+- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.19) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet, FeatherNotes, FeatherWorks Launcher.
 - [ ] **Ribbon icons**: redraw the ones that still look rough, so every tab
       has a clear and consistent set (in `feather-ui`, shared by all apps). [#1](https://github.com/feather-works/feather-ui/issues/1)
 
@@ -85,6 +85,8 @@ Usability is fine.
 
 - [ ] Optimize the remaining slow parts (most of it is likely in pelicano). [#4](https://github.com/feather-works/feathernotes/issues/4)
   - Measured on a 50 MB log (16/11/2026): typing no longer rescans the whole text for look-alike letters on every key (−37 ms per key; released in v0.1.17). Measured again on 16/11 (48 MB, 600k lines, release build): opening went from 146 to 75 ms (no extra copy of the text, one quick pass for broken accents) and the Properties panel from 215 to 150 ms (counts in one pass); on main for the next release. Still left, all in pelicano: an idle frame or a key ~25–29 ms (9 ms on a small note), the first frame 205 ms, Find 175–195 ms, Replace All ~540 ms, and ~60 ms per frame while a big selection is active (the item below).
+  - A growing log that ends in a line break (almost all of them) was read again in full on every change; now only the new part comes in: 48 MB log, 115 → 0.1–0.2 ms (21/12/2026, for the next version).
+- [x] Find previous: Shift+F3 and an arrow in the Find panel, F3 for next (21/12/2026, for the next version).
 - [x] Selection word and character count, and "Transform selection" (upper/lower case, Base64/JWT, URL, HTML, escapes), and startup on graphics cards without usable Vulkan/OpenGL (released in v0.1.16).
 - [x] Read-only hex viewer (released in v0.2.0). Sticky-note pin hidden on Wayland, where it could not work (on main). The chosen encoding and line ending are saved to the session right away, and saving also flushes the folder to disk on Linux (on main).
 - [ ] pelicano: selection length or range, so the status bar does not copy the whole selection every frame.
