@@ -8,7 +8,7 @@ Status: ✅ in good shape · 🟡 usable, needs work · 🔴 early stage
 
 ## Every app
 
-- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.19) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF.
+- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.19) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet.
 - [ ] **Ribbon icons**: redraw the ones that still look rough, so every tab
       has a clear and consistent set (in `feather-ui`, shared by all apps). [#1](https://github.com/feather-works/feather-ui/issues/1)
 
@@ -18,11 +18,11 @@ The most complete app. Formulas are in good shape.
 
 - [ ] More languages (interface, function names and help beyond Portuguese
       and English; Spanish released, French interface released in v0.3.1). [#141](https://github.com/feather-works/feathersheet/issues/141)
-- [ ] Faster formula recalculation (exact VLOOKUP/HLOOKUP/MATCH answered by an index, 3.7× less CPU on 61k lookups; approximate VLOOKUP/XLOOKUP/MATCH/XMATCH by binary search, 2000 of them on 200k rows from 0.5–85 s down to 7–26 ms; exact XLOOKUP from the end by the index, 80 s down to 19–178 ms; for v0.5.4). [#142](https://github.com/feather-works/feathersheet/issues/142)
+- [ ] Faster formula recalculation (exact VLOOKUP/HLOOKUP/MATCH answered by an index, 3.7× less CPU on 61k lookups; approximate VLOOKUP/XLOOKUP/MATCH/XMATCH by binary search, 2000 of them on 200k rows from 0.5–85 s down to 7–26 ms; exact XLOOKUP from the end by the index, 80 s down to 19–178 ms; for v0.5.4; RANK.EQ, RANK.AVG and PERCENTRANK from the sorted column, 1,000 of them on 20k rows from 95–372 down to 1–5 ms, for v0.5.5; next: COUNTIF and SUMIF with `>`, `<>` or a wildcard still scan the column, 255–775 ms). [#142](https://github.com/feather-works/feathersheet/issues/142)
 - [ ] Better FeatherQuery (Power Query M ↔ FeatherQuery script and the queries saved inside .xlsx released in v0.3.0; renaming, folders, named steps, Excel .iqy Web queries, SQLite, PostgreSQL, MySQL and SQL Server databases and macro autocomplete released in v0.3.3). [#94](https://github.com/feather-works/feathersheet/issues/94), [#93](https://github.com/feather-works/feathersheet/issues/93), [#70](https://github.com/feather-works/feathersheet/issues/70)
 - [ ] Test many more macros (real VBA files converted to JavaScript; 88 test macros pass, now with Evaluate, Find of the last row, Split(...)(n), Subtotal after AutoFilter and Find with MatchCase). [#143](https://github.com/feather-works/feathersheet/issues/143)
 - [ ] Look for other integrations. [#144](https://github.com/feather-works/feathersheet/issues/144)
-- [ ] Macro editor with more room for code: tabs, procedure bar and Save/Run bar in one row, debug toolbar next to the tabs, taller Project Explorer and Properties, narrower Immediate window; macro help (F1) without commands the engine lacks (`sheet.style`, `wb.setTabColor`, `wb.freezePanes`).
+- [ ] Macro editor with more room for code: tabs, procedure bar and Save/Run bar in one row, debug toolbar next to the tabs, taller Project Explorer and Properties, narrower Immediate window; macro help (F1) without commands the engine lacks (done 21/12 for v0.5.5: `style`, `goToSheet`, `sheets()`, `setShowGridlines` and `autoFitColumn` now exist, five others left the guide, and a test checks every command).
 - [x] Sparklines in cells (v0.2.9).
 - [x] Gantt today line and bars colored by status (released in v0.3.0; feather-charts v0.3.5 by tag since v0.3.1). [#133](https://github.com/feather-works/feathersheet/issues/133)
 - [ ] Slicers and timelines for pivot tables; slicers on regular tables too (Table Design ▸ Insert Slicer, open and save in `.xlsx`). [#145](https://github.com/feather-works/feathersheet/issues/145)
