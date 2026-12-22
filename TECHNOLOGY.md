@@ -50,7 +50,7 @@ which stores the content of the `f··z` files (`.fshz`, `.fsdz`, `.fdoz`).
 | `dialogo`, `componentes`, `seletor_cor`, `formatacao` | ✓ | ✓ | ✓ | ✓ | — |
 | `consulta` (windows with sidebar and illustration) | ✓ | — | — | — | — |
 | `tinta`, `caneta`, `clique_caneta` (ink and pen) | ✓ | — | — | — | — |
-| `opiniao` (send feedback, v0.3.19) | in progress | in progress | in progress | in progress | in progress |
+| `opiniao` (send feedback, v0.3.21) | in progress | in progress | in progress | in progress | in progress |
 
 ## Startup screens (reference: FeatherSheet)
 

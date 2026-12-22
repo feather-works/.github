@@ -8,7 +8,7 @@ Status: ✅ in good shape · 🟡 usable, needs work · 🔴 early stage
 
 ## Every app
 
-- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.19) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet, FeatherNotes, FeatherWorks Launcher.
+- [ ] **Send feedback** (21/12/2026): one shared window (`feather_ui::opiniao`, v0.3.21) asks how using the app is going, a defect or an idea, and opens an email or GitHub draft; it asks by itself once, on the tenth launch. Nothing is sent without the person pressing send. Arriving app by app. Done for the next version: FeatherPDF, FeatherSheet, FeatherNotes, FeatherWorks Launcher, FeatherCAD.
 - [ ] **Ribbon icons**: redraw the ones that still look rough, so every tab
       has a clear and consistent set (in `feather-ui`, shared by all apps). [#1](https://github.com/feather-works/feather-ui/issues/1)
 
@@ -145,11 +145,13 @@ the grid, query history, format SQL, EXPLAIN, reconnect on a dropped connection.
 
 2D technical drawing (`.fcdz`, `.dxf`, PDF) with an MCP server that lets an assistant draw.
 Left the FeatherOffice repository on 2026-11-16 and now lives in
-[feather-works/feathercad](https://github.com/feather-works/feathercad). Still a Tauri window; comes after the office apps.
+[feather-works/feathercad](https://github.com/feather-works/feathercad). All Rust since 14/12/2026 (`pelicano` window).
 
 - [ ] Phase 2: read every DXF entity without losing data (DWG later).
 - [ ] Phase 3: paper space (layouts and viewports).
-- [ ] Native window with `pelicano`/`feather-ui`, like the other apps (today Tauri + TypeScript). In progress in `crates/feathercad`: every Tauri window ported (tabs with their own undo, layers, properties, settings, live MCP); still to do: real use on Linux and Windows, then delete the Tauri app.
+- [x] Native window with `pelicano`/`feather-ui`, like the other apps (14/12/2026; the Tauri app was deleted).
+- [x] Next version: drawings come back after a crash, PDF on the paper of the sheet itself, AutoCAD aliases in Portuguese too, Enter repeats the last command, undo inside a command removes only the last point.
+- [ ] Warn before saving a DXF that loses something (in progress).
 - [x] First release: 0.1.0 alpha on 2026-11-16 (`.deb` and Windows installer; `.tar.gz` for the Launcher added on 2026-11-19).
 - [ ] Run the Windows installer on a real Windows machine (it was cross-built on Linux).
 
